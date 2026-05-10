@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display:grid;
+            justify-content: center;
+            align-items: center;
+        }
+        .header{
+            display: block;
+        }
+        .form{
+            padding: 10px 20px;
+            width: max-content;
+            background:  #D3D3D3;
+        }
+        table tr td{
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="header" align="center">
+        <img src="https://mail.saylaniwelfare.com/static/media/logo_saylaniwelfare.22bf709605809177256c.png" alt="saylani">
+        <h1>Saylani Online Academy</h1>
+    </div>
+
+    <div class="form" align="center">
+        <h1>Student Registration Form</h1>
+        <form action="./dashboard.html">
+            <table cellpadding="5">
+                <tr>
+                    <td><label for="name">Name:</label></td>
+                    <td><input type="text" name="name" id="name" placeholder="Name" required></td>
+                </tr>
+                <tr>
+                    <td><label for="fathername">Father Name:</label></td>
+                    <td><input type="text" name="father-name" id="fathername" placeholder="Father Name" required></td>
+
+                </tr>
+                <tr>
+                    <td><label for="password">Password:</label></td>
+                    <td><input type="password" name="password" id="password" placeholder="********" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@]).{8}$" required></td>
+                </tr>
+                <tr>
+                    <td><label for="address">Address:</label></td>
+                    <td><textarea id="address" placeholder="Address" required></textarea></td>
+                </tr>
+                <tr>
+                    <td>Gender:</td>
+                    <td>
+                        <span><input type="radio" name="gender" value="male" id="male"><label for="male">Male</label></span>
+                        <span><input type="radio" name="gender" value="female" id="female"><label for="female">Female</label></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Language:</td>
+                    <td>
+                        <span><input type="checkbox" value="urdu" id="urdu"><label for="urdu">Urdu</label></span>
+                        <span><input type="checkbox" value="english" id="english"><label for="english">English</label></span>
+                        <span><input type="checkbox" value="arabic" id="arabic"><label for="arabic">Arabic</label></span>
+                        <span><input type="checkbox" value="chines" id="chines"><label for="chines">Chines</label></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="dob">DOB:</label></td>
+                    <td><input type="date" id="dob"></td>
+                </tr>
+                <tr>
+                    <td><label for="email">Email Id:</label></td>
+                    <td><input type="email" id="email" placeholder="Email Id" required></td>
+                </tr>
+                <tr>
+                    <td><label for="number">Mobile Number:</label></td>
+                    <td><input type="number" id="number" placeholder="Mobile Number" required></td>
+                </tr>
+                <tr>
+                    <td><label for="cities">City:</label></td>
+                    <td>
+                        <select name="city" id="cities">
+                            <option value="slect-city" disabled selected>Select Your City</option>
+                            <option value="hyderabad">Hyderabad</option>
+                            <option value="karachi">Karachi</option>
+                            <option value="faisalabad">Faisalabad</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="hobbies">Hobbies:</label></td>
+                    <td>
+                        <select name="hobbies" id="hobbies" multiple size="4">
+                            <option value="cricket">Cricket</option>
+                            <option value="football">Football</option>
+                            <option value="hokey">Hokey</option>
+                            <option value="tennis">Tennis</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Picture Upload:</td>
+                    <td>
+                        <span><input type="file" required></span>
+                        <span><button>Upload</button></span>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="1"></td>
+                    <td><button type="submit">Submit Form</button></td>
+                </tr>
+            </table>
+        </form>
+    </div>
+
+
+</body>
+</html>
